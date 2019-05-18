@@ -45,6 +45,10 @@ Django에서 제공하는 [User](#user) 모델의 인증 기능을 그대로 활
 ## Credit
 
 ## Member
+* **nickname** : 같은 room 안에서는 unique 해야 함.
+* **account** : nullable.
+* **room**
+* **user** : nullable. 같은 room 안에서는 unique 해야 함.
 
 # Fields
 
