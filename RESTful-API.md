@@ -62,16 +62,6 @@
     }
     ```
 
-    OR
-
-    - **Code:** 403 Forbidden
-    - **Content:**
-    ```json
-    {
-      "detail": "You do not have permission to perform this action."
-    }
-    ```
-
 
 ## Get User Info
 
@@ -101,6 +91,16 @@
     ```json
     {
       "detail": "Authentication credentials were not provided."
+    }
+    ```
+
+    OR
+
+    - **Code:** 401 Unauthorized
+    - **Content:**
+    ```json
+    {
+      "detail": "Invalid token."
     }
     ```
 
